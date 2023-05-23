@@ -1,0 +1,8 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(https://b2b.kappa-tr.com/assets/sliders/banner.jpg);
+    background-size: contain;
+    background-repeat: round;
+}
