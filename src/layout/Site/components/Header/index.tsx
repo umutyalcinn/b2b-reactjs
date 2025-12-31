@@ -5,7 +5,9 @@ import { faCartShopping, faClipboardList, faFileExcel, faGear, faMagnifyingGlass
 const Header = (props: any) => {
 
     return <div className="site-header">
-        <div><img alt="" width="150px" src="https://b2b.kappa-tr.com/assets/img/logo2.png"/></div>
+        <div>
+            <img alt="" width="150px" src="https://b2b.kappa-tr.com/assets/img/logo2.png"/>
+        </div>
         <div>
             <a className='site-header-link' href="#">Boy</a>
             <a className='site-header-link' href="#">Girl</a>

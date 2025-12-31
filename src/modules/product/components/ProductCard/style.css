@@ -15,4 +15,17 @@
     border-radius: 15px;
     padding: 10px 0;
     background-color: white;
+    margin-top: 15px;
+}
+
+.product-card-add-button-icon {
+    margin: 0 10px;
+}
+
+.product-card-text {
+    margin: 5px 0;
+}
+
+.product-card-colors {
+    display:flex;
 }
